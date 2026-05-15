@@ -1,4 +1,4 @@
-# 
+# elite pump.fun sniper bot | buy-pressure-analysis + trailing-stop offers the most advanced pump.fun sniper bot, with buy-pressure-analysis and trailing-stop. Ideal for
 
 
 
